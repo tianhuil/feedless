@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Undistracted",
+  "version": "0.0.1",
+  "description": "Hides feeds and attention traps on social sites.",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.x.com/*",
+        "*://*.twitter.com/*",
+        "*://*.instagram.com/*",
+        "*://*.youtube.com/*",
+        "*://*.facebook.com/*",
+        "*://*.linkedin.com/*"
+      ],
+      "js": ["dist/content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "dist/background.js"
+  },
+  "permissions": ["storage"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "undistracted-safari",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "vitest run",
+    "safari:install": "bash scripts/safari-install.sh",
+    "safari:reload": "bash scripts/safari-reload.sh"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.0.1",
+    "vitest": "^5.1.2"
+  }
+}
