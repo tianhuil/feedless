@@ -21,6 +21,8 @@ xcodebuild -project safari/Undistracted/Undistracted.xcodeproj \
   -scheme Undistracted \
   -configuration Debug \
   -derivedDataPath safari/build \
+  ${DEVELOPMENT_TEAM:+DEVELOPMENT_TEAM=$DEVELOPMENT_TEAM CODE_SIGN_STYLE=Automatic} \
+  ${DEVELOPMENT_TEAM:+-allowProvisioningUpdates} \
   build
 
 APP="safari/build/Build/Products/Debug/Undistracted.app"
